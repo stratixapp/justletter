@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#12060f">
+<title>A Little Diwali Magic ✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="rangoli" aria-hidden="true"></div>
+<div class="lanterns" id="lanterns" aria-hidden="true"></div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div class="toran" id="toran" aria-hidden="true"></div>
+<div class="veil" id="veil"></div>
+
+<header class="topbar">
+  <span class="brand"><span>✦</span> A LITTLE DIWALI MAGIC</span>
+  <button class="sound-toggle is-on" id="soundToggle" aria-label="Toggle sound">♫ <span>Sound on</span></button>
+</header>
+
+<main>
+  <section class="screen active" id="welcome">
+    <div class="eyebrow">FOR YOU</div>
+    <div class="hero-diya" aria-hidden="true"><div class="halo"></div><div class="flame"></div><div class="bowl"></div></div>
+    <h1>Some lights are beautiful.<br><em>Some feel like you.</em></h1>
+    <p class="lead">Tonight, among a thousand glowing lights, I made a little world just for you.</p>
+    <button class="primary-btn" data-go="journey">Open your surprise <span>✦</span></button>
+  </section>
+
+  <section class="screen" id="journey">
+    <div class="kicker">01 — THE NIGHT IS YOUNG</div>
+    <h2>A thousand lights.<br><em>One favourite person.</em></h2>
+    <p class="lead">Every diya has a little flame. Every flame has a little warmth. And somehow, you bring both into my world.</p>
+    <div class="diya-row">
+      <button class="mini-diya" data-message="You make ordinary days glow."><span class="mf"></span><span class="mb"></span><small>GLOW</small></button>
+      <button class="mini-diya" data-message="Your smile is my favourite kind of light."><span class="mf"></span><span class="mb"></span><small>SMILE</small></button>
+      <button class="mini-diya" data-message="Somewhere in this universe, my heart chose you."><span class="mf"></span><span class="mb"></span><small>US</small></button>
+    </div>
+    <p class="hint" id="diyaMessage">Touch a diya. Each one is holding a little thought for you.</p>
+    <button class="text-btn" data-go="wishes">There is more… <span>→</span></button>
+  </section>
+
+  <section class="screen" id="wishes">
+    <div class="kicker">02 — LITTLE WISHES</div>
+    <h2>If I could send you<br><em>three wishes tonight…</em></h2>
+    <div class="wish-grid">
+      <article class="wish"><div>☼</div><span>01 / LIGHT</span><h3>May your days shine</h3><p>May every morning bring you a reason to smile and the courage to chase every dream.</p></article>
+      <article class="wish"><div>♡</div><span>02 / LOVE</span><h3>May your heart feel safe</h3><p>May you always be surrounded by kindness, warmth, and a love that sees how special you are.</p></article>
+      <article class="wish"><div>✧</div><span>03 / MAGIC</span><h3>May life surprise you</h3><p>May beautiful little moments find you when you least expect them. You deserve that magic.</p></article>
+    </div>
+    <button class="primary-btn" data-go="letter">One last little thing <span>♡</span></button>
+  </section>
+
+  <section class="screen" id="letter">
+    <div class="kicker">03 — FROM MY HEART</div>
+    <h2>A letter, lit <em>with love.</em></h2>
+    <button class="gift" id="gift" aria-label="Open the gift"><span class="spark">✧</span><span class="box"><i></i><b></b></span><small>TO YOU, WITH LOVE</small></button>
+    <p class="hint" id="giftHint">Tap the gift to open your letter</p>
+    <article class="love-letter hidden" id="loveLetter">
+      <div class="letter-top">✦ A LITTLE NOTE FOR YOU ✦</div>
+      <h3>My favourite light,</h3>
+      <p>In a sky full of fireworks, in streets full of celebration, and in a night filled with a million little lights, I still think the loveliest thing is the warmth you bring.</p>
+      <p>I hope this Diwali brings you endless happiness, peaceful moments, beautiful surprises, and all the love your heart can hold.</p>
+      <p>And if I could make one wish tonight, it would be to see you smile a little brighter.</p>
+      <p class="sign">With all my love ♡</p>
+    </article>
+    <button class="text-btn hidden" id="toMemories" data-go="memories">Wait… there's something I want you to see →</button>
+  </section>
+
+  <section class="screen" id="memories">
+    <div class="kicker">04 — OUR LITTLE MOMENTS</div>
+    <h2>Every frame,<br><em>a little Diwali.</em></h2>
+    <div class="reel" id="reel">
+      <figure class="on"><img src="assets/images/art1.jpg" alt=""><figcaption>In a crowd of a thousand, I'd still find you.</figcaption></figure>
+      <figure><img src="assets/images/art2.jpg" alt=""><figcaption>You, in white and jasmine. My calm.</figcaption></figure>
+      <figure><img src="assets/images/art3.jpg" alt=""><figcaption>Under the stars, by lantern light, it's always you.</figcaption></figure>
+      <figure><img src="assets/images/art4.jpg" alt=""><figcaption>Quiet moments with you are my favourite.</figcaption></figure>
+      <figure><img src="assets/images/art5.jpg" alt=""><figcaption>You blow kisses. I forget how to breathe.</figcaption></figure>
+    </div>
+    <div class="dots" id="dots"></div>
+    <button class="primary-btn" data-go="final">The final surprise <span>✦</span></button>
+  </section>
+
+  <section class="screen" id="final">
+    <div class="stage" id="st1"><div class="kicker">05 — THE SKY IS OURS</div><div id="lines"></div></div>
+    <div class="stage hidden" id="st2">
+      <div class="hero-diya big" aria-hidden="true"><div class="halo"></div><div class="flame unlit" id="bigFlame"></div><div class="bowl"></div></div>
+      <h2>Light the last diya,<br><em>just for us.</em></h2>
+      <button class="primary-btn" id="lightBtn">Light it ♡</button>
+    </div>
+    <div class="stage hidden" id="st3">
+      <div class="ily">I love you</div>
+      <p class="lead">Every light in this sky is just one reason why.</p>
+      <h3 class="ask">Will you be my light,<br>every Diwali, forever?</h3>
+      <div class="answers"><button class="primary-btn" data-yes>Always ♡</button><button class="primary-btn alt" data-yes>Always &amp; forever ✦</button></div>
+    </div>
+    <div class="stage hidden" id="st4">
+      <div class="script">Happy Diwali, You.</div>
+      <p class="lead">Always. Every light, every night, every year.<br>It was always going to be you. ♡</p>
+      <button class="primary-btn" id="again">More fireworks ✧</button>
+      <button class="restart" id="restart">↺ Experience it again</button>
+    </div>
+  </section>
+</main>
+<footer>LIGHTS FADE. BEAUTIFUL MOMENTS STAY. <span>♡</span></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
